@@ -1,0 +1,18 @@
+.fx-tunnel {
+  height: 100%;
+  min-height: 280px;
+  width: 100%;
+  position: relative;
+}
+.fx-tunnel canvas {
+  display: block;
+  touch-action: pan-y;
+}
+.fx-tunnel-fallback {
+  display: grid;
+  place-content: center;
+  min-height: 280px;
+  color: #a2c6d0;
+  font: 14px var(--mono, monospace);
+  padding: 25px;
+}

@@ -1,0 +1,31 @@
+.fx-genie {
+  height: 510px;
+  position: relative;
+}
+.fx-genie canvas {
+  display: block;
+  position: sticky;
+  top: 70px;
+  width: 100%;
+  height: 350px;
+  pointer-events: none;
+}
+@media (max-width: 600px) {
+  .fx-genie {
+    height: 460px;
+  }
+  .fx-genie canvas {
+    height: 240px;
+    top: 60px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx-genie {
+    height: 320px;
+  }
+  .fx-genie canvas {
+    position: relative;
+    top: 0;
+    height: 320px;
+  }
+}

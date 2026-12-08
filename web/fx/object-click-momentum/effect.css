@@ -1,0 +1,13 @@
+.fx-momentum {
+  transform-style: preserve-3d;
+  transform-origin: center;
+  touch-action: manipulation;
+}
+.fx-momentum:active:not(:disabled) {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx-momentum {
+    transform: none !important;
+  }
+}

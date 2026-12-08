@@ -1,0 +1,2 @@
+import fs from 'node:fs/promises';import {analyzeTraces} from './lib/engine.mjs';
+try{const file=process.argv[2];if(!file)throw Error('Usage: node cli.mjs otlp.json [--fail-on-error]');const report=analyzeTraces(await fs.readFile(file,'utf8'));console.log(JSON.stringify(report,null,2));process.exitCode=process.argv.includes('--fail-on-error')&&report.errorCount?1:0}catch(e){console.error(e.message);process.exitCode=2}

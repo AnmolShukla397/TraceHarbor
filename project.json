@@ -1,0 +1,7 @@
+{
+  "id": "traceharbor",
+  "name": "TraceHarbor",
+  "color": "#77c8de",
+  "description": "Inspect uploaded OpenTelemetry traces, self time and errors.",
+  "port": 8942
+}
