@@ -64,6 +64,8 @@ Uploaded OTLP JSON only; no live collector, backend credentials, sampling repair
 - Local font files and their OFL licenses are included. Dependency licenses are collected in `THIRD_PARTY_NOTICES.md`.
 - No third-party scripts, analytics, remote fonts or AI requests run in the browser.
 
+See [the data-flow and architecture guide](docs/data-flow.md) for how uploaded OTLP JSON moves through validation, analysis, persistence and display.
+
 ## API
 
 All routes live under `/api`. Signup/login/demo return the account and a CSRF token; keep the HttpOnly session cookie and send the token as `x-csrf-token` on authenticated mutations. The JSON account API is same-origin.
